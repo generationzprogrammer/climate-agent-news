@@ -1,0 +1,70 @@
+name: Daily news texts for zerocarbonx.cn
+
+# Full texts of the daily news (scripts/grenn_daily_texts.py) for the text database of zerocarbonx.cn, whose server in
+# mainland China cannot reach Google News and many publishers. Fetching only: no model, no API key. The bodies go to the
+# branch daily-texts (one force-pushed commit, never main); the server reads them through api.github.com and translates
+# them itself. Added 2026-11-30 at the request of the zerocarbonx.cn team.
+on:
+  schedule:
+    - cron: "20 */3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+concurrency:
+  group: green-daily-texts
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    # reads untrusted web pages: read-only token
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      PYTHONPATH: src
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: python -m pip install -e . -r requirements-daily-fulltext.txt
+      - name: Previous output (branch daily-texts)
+        run: |
+          mkdir -p out
+          if git fetch -q --depth 1 origin daily-texts; then git archive FETCH_HEAD | tar -x -C out; fi
+          ls out
+      - name: Fetch the bodies
+        run: python scripts/grenn_daily_texts.py --out out --days 7 --keep-days 10 --max-minutes 40 --workers 6
+      - uses: actions/upload-artifact@v4
+        with:
+          name: daily-texts-${{ github.run_id }}-${{ github.run_attempt }}
+          path: out
+          retention-days: 2
+          if-no-files-found: error
+
+  publish:
+    needs: collect
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: daily-texts-${{ github.run_id }}-${{ github.run_attempt }}
+          path: out
+      - name: Push to the daily-texts branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          python3 -c "import json,glob; [json.load(open(p, encoding='utf-8')) for p in glob.glob('out/texts/*.json')]; json.load(open('out/state.json', encoding='utf-8')); print('ok')"
+          cd out
+          echo '每日新闻全文（原文）：由 .github/workflows/daily-texts.yml 每三小时覆盖，供 zerocarbonx.cn 文本数据库读取并在其服务器上翻译。只抓公开页面，遵守 robots、付费墙与登录限制。' > README.md
+          git init -q -b daily-texts
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "daily texts (run ${{ github.run_id }}) [skip ci]"
+          git push -q --force "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" daily-texts
