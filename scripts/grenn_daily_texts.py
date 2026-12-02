@@ -78,6 +78,20 @@ def candidates(db_path: Path, days: int) -> list:
     return rows
 
 
+# extract() flags it may raise on a real article; a long enough body is kept despite them (zerocarbonx.cn,
+# 2026-12-02). Script / data noise, replacement characters and unfollowed pagination are never accepted.
+SOFT_FLAGS = {"no_explicit_article_container", "last_block_needs_review", "source_block_coverage_below_90pct"}
+
+
+def complete_enough(body: str, flags: list) -> bool:
+    chinese = len(re.findall(r"[一-鿿]", body)) > len(body) * .35
+    if len(body) < (250 if chinese else 500):
+        return False
+    if not flags:
+        return True
+    return set(flags) <= SOFT_FLAGS and len(body) >= (600 if chinese else 1500)
+
+
 def fetch_one(job: dict, fetcher: Fetcher, known: dict, deadline: float) -> dict:
     """The article's body, or why there is none."""
     timing = collections.defaultdict(float)
@@ -93,8 +107,7 @@ def fetch_one(job: dict, fetcher: Fetcher, known: dict, deadline: float) -> dict
             raise StopFetch("publisher_url_unresolved")
     final, html, _raw, _headers = fetcher.get(clean_url(url), timing)
     body, checks = extract(html, job["title"], final)
-    minimum = 250 if len(re.findall(r"[一-鿿]", body)) > len(body) * .35 else 500
-    if checks.get("completeness_flags") or len(body) < minimum:
+    if not complete_enough(body, checks.get("completeness_flags") or []):
         raise StopFetch("fulltext_completeness_review")
     return {"u": final, "t": job["title"], "p": job["publisher"], "x": body.strip(),
             "at": datetime.now(timezone.utc).isoformat(timespec="seconds")}

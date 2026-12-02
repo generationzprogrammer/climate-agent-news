@@ -5,6 +5,11 @@ name: Daily news texts for zerocarbonx.cn
 # branch daily-texts (one force-pushed commit, never main); the server reads them through api.github.com and translates
 # them itself. Added 2026-11-30 at the request of the zerocarbonx.cn team.
 on:
+  # right after the daily data update (new articles appear there); GitHub delays or drops schedules, so the
+  # three-hourly run is only the fallback
+  workflow_run:
+    workflows: ["每日更新气候文本数据平台"]
+    types: [completed]
   schedule:
     - cron: "20 */3 * * *"
   workflow_dispatch:
