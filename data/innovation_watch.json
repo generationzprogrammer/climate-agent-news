@@ -1006,6 +1006,106 @@
       "status": "ok",
       "sha256": "9374a25a0a39a604c99aa95392cc4a979f81499328e2a7390d8b1dcb8fc11f1f",
       "bytes": 13141
+    },
+    "s_innoboost": {
+      "checked_at": "2026-12-14T05:45:13.294241+00:00",
+      "url": "https://www.iea.org/articles/green-innoboost",
+      "status": "http_403"
+    },
+    "s_isa": {
+      "checked_at": "2026-12-14T05:45:13.294241+00:00",
+      "url": "https://isolaralliance.org/work/projects",
+      "status": "URLError"
+    },
+    "s_isa_origin": {
+      "checked_at": "2026-12-14T05:45:13.294241+00:00",
+      "url": "https://isolaralliance.org/about/background",
+      "status": "URLError"
+    },
+    "s_iter": {
+      "checked_at": "2026-12-14T05:45:13.294241+00:00",
+      "url": "https://www.iter.org/about/iter-members",
+      "status": "ok",
+      "sha256": "603886bde8bdb2d28fe92bfbf5a111f5c65c374b8202c32ddab9fc58755fe969",
+      "bytes": 130096
+    },
+    "s_iter_rules": {
+      "checked_at": "2026-12-14T05:45:13.294241+00:00",
+      "url": "https://www.iter.org/status-organization",
+      "status": "ok",
+      "sha256": "1a237c90453149e5f457504debf8b679fbdf093a1e274d1369d53fd38a44d9d3",
+      "bytes": 101042
+    },
+    "s_kcic": {
+      "checked_at": "2026-12-14T05:45:13.294241+00:00",
+      "url": "https://www.kenyacic.org/",
+      "status": "ok",
+      "sha256": "becf9dc3c6057033e02cbe9cad247cbc4183c71619fc578041a0ce6c85fba9fd",
+      "bytes": 185622
+    },
+    "s_kcic_partners": {
+      "checked_at": "2026-12-14T05:45:13.294241+00:00",
+      "url": "https://www.kenyacic.org/programmes/cleantech",
+      "status": "ok",
+      "sha256": "e3eab9dc91ebe8fdc942407ea38c13096d568c437e5f0c78d6baf2e81165f5e6",
+      "bytes": 148034
+    },
+    "s_mit": {
+      "checked_at": "2026-12-14T05:45:13.294241+00:00",
+      "url": "https://energy.mit.edu/industry-membership",
+      "status": "http_403"
+    },
+    "s_nedo": {
+      "checked_at": "2026-12-14T05:45:13.294241+00:00",
+      "url": "https://www.nedo.go.jp/english/news/reports_20130222.html",
+      "status": "ok",
+      "sha256": "667871b18d9f159910d6ae50d9efb99a75700fc9d30b1a7afd58094cb4d3b6ed",
+      "bytes": 36484
+    },
+    "s_nedo_lyon": {
+      "checked_at": "2026-12-14T05:45:13.294241+00:00",
+      "url": "https://www.nedo.go.jp/content/100871965.pdf",
+      "status": "ValueError"
+    },
+    "s_ore": {
+      "checked_at": "2026-12-14T05:45:13.294241+00:00",
+      "url": "https://ore.catapult.org.uk/resource-hub/projects/ge-testing-research-development-programme",
+      "status": "ok",
+      "sha256": "a337139eb63deeea9243d4682f3403328424f477619145fdb23f993ba5ac2caa",
+      "bytes": 174494
+    },
+    "s_ore_eval": {
+      "checked_at": "2026-12-14T05:45:13.294241+00:00",
+      "url": "https://cms.ore.catapult.org.uk/wp-content/uploads/2025/06/Impact-Evaluation-Summary-Report-FINAL.pdf",
+      "status": "ValueError"
+    },
+    "s_peer_384f2605c916": {
+      "checked_at": "2026-12-14T05:45:13.294241+00:00",
+      "url": "https://www.sri.com/about-us/",
+      "status": "ok",
+      "sha256": "764f0e22fe1981bbf51b77d77e4818c49654cf165cb51780b609271aa5c6b4e1",
+      "bytes": 164051
+    },
+    "s_peer_5037d1cda2d1": {
+      "checked_at": "2026-12-14T05:45:13.294241+00:00",
+      "url": "https://www.vttresearch.com/en/about-us/how-partner-us",
+      "status": "ok",
+      "sha256": "da63896162f136f7a431ab9c4425b7a069fa4ef89e2c64f9424cb918d7453599",
+      "bytes": 197693
+    },
+    "s_peer_618e51a76826": {
+      "checked_at": "2026-12-14T05:45:13.294241+00:00",
+      "url": "https://www.nsf.gov/funding/opportunities/iucrc-industry-university-cooperative-research-centers-program/5501/nsf13-594/solicitation",
+      "status": "ok",
+      "sha256": "75808760a9f6d1562ec3ff0f1048bf11e29140eff35ca7ffe5aca68c44d2dbc4",
+      "bytes": 186250
+    },
+    "s_peer_9d7101415ca4": {
+      "checked_at": "2026-12-14T05:45:13.294241+00:00",
+      "url": "https://www.yissum.co.il/about-us/",
+      "status": "ok",
+      "sha256": "d21a39da893e25d3323cc9055c90cf7b7614f306660958b1c6e545f9c80758b3",
+      "bytes": 136316
     }
   },
   "candidates": [
@@ -3232,11 +3332,331 @@
       "discovery_source_id": "s_hysa",
       "discovered_at": "2026-12-06T22:25:20.822195+00:00",
       "status": "pending_editorial_review"
+    },
+    {
+      "id": "candidate_e08ee00365606965",
+      "url": "https://www.iter.org/fusion-energy/international-tokamak-research",
+      "title_original": "International Tokamak Research",
+      "discovery_source_id": "s_iter",
+      "discovered_at": "2026-12-14T05:45:13.294241+00:00",
+      "status": "pending_editorial_review"
+    },
+    {
+      "id": "candidate_f960e95545d61d0b",
+      "url": "https://www.iter.org/node/20687/world-dignitaries-celebrate-collaborative-achievement",
+      "title_original": "Start of assembly | World dignitaries celebrate a collaborative achievement",
+      "discovery_source_id": "s_iter",
+      "discovered_at": "2026-12-14T05:45:13.294241+00:00",
+      "status": "pending_editorial_review"
+    },
+    {
+      "id": "candidate_24b6d8e27d6cd86a",
+      "url": "https://www.iter.org/node/20687/iter-scientist-fellows-are-cutting-edge",
+      "title_original": "Research | ITER Scientist Fellows are at the cutting edge",
+      "discovery_source_id": "s_iter",
+      "discovered_at": "2026-12-14T05:45:13.294241+00:00",
+      "status": "pending_editorial_review"
+    },
+    {
+      "id": "candidate_0c6a75dce5ce4001",
+      "url": "https://www.iter.org/node/20687/iters-biggest-partner-pledges-full-support",
+      "title_original": "Stakeholders | ITER's biggest partner pledges full support",
+      "discovery_source_id": "s_iter",
+      "discovered_at": "2026-12-14T05:45:13.294241+00:00",
+      "status": "pending_editorial_review"
+    },
+    {
+      "id": "candidate_2c692dc7d7584506",
+      "url": "https://www.iter.org/node/20687/iters-impact-european-economy-and-society",
+      "title_original": "Businesses, jobs, technology | ITER's impact on European economy and society",
+      "discovery_source_id": "s_iter",
+      "discovered_at": "2026-12-14T05:45:13.294241+00:00",
+      "status": "pending_editorial_review"
+    },
+    {
+      "id": "candidate_35910df69d076438",
+      "url": "https://www.kenyacic.org/our-work",
+      "title_original": "Key sectors Where innovation makes a difference",
+      "discovery_source_id": "s_kcic",
+      "discovered_at": "2026-12-14T05:45:13.294241+00:00",
+      "status": "pending_editorial_review"
+    },
+    {
+      "id": "candidate_f709a9d2e8b34cc6",
+      "url": "https://www.kenyacic.org/knowledge-hub/publications",
+      "title_original": "Publications Research, guides and long-form resources",
+      "discovery_source_id": "s_kcic",
+      "discovered_at": "2026-12-14T05:45:13.294241+00:00",
+      "status": "pending_editorial_review"
+    },
+    {
+      "id": "candidate_a5901ef68d0bd418",
+      "url": "https://www.kenyacic.org/newsroom/research",
+      "title_original": "Research Browse our latest research",
+      "discovery_source_id": "s_kcic",
+      "discovered_at": "2026-12-14T05:45:13.294241+00:00",
+      "status": "pending_editorial_review"
+    },
+    {
+      "id": "candidate_61687a208f88106c",
+      "url": "https://www.nedo.go.jp/content/100763123.pdf",
+      "title_original": "Japan－U.S. Collaborative Smart Grid Demonstration Project in New Mexico Part 1 Efforts in Los Alamos",
+      "discovery_source_id": "s_nedo",
+      "discovered_at": "2026-12-14T05:45:13.294241+00:00",
+      "status": "pending_editorial_review"
+    },
+    {
+      "id": "candidate_18c97b8e92c70010",
+      "url": "https://www.nedo.go.jp/content/100763124.pdf",
+      "title_original": "Japan－U.S. Collaborative Smart Grid Demonstration Project in New Mexico Part 2 Efforts in Albuquerque",
+      "discovery_source_id": "s_nedo",
+      "discovered_at": "2026-12-14T05:45:13.294241+00:00",
+      "status": "pending_editorial_review"
+    },
+    {
+      "id": "candidate_4f07f8e9e1b697c2",
+      "url": "https://www.nedo.go.jp/content/100864936.pdf",
+      "title_original": "Japan-U.S.CollaborativeSmartGridDemonstrationProjectinMauiIslandofHawaiiState:Acasestudy （1.9MB）",
+      "discovery_source_id": "s_nedo",
+      "discovered_at": "2026-12-14T05:45:13.294241+00:00",
+      "status": "pending_editorial_review"
+    },
+    {
+      "id": "candidate_9a5eeccb110da259",
+      "url": "https://ore.catapult.org.uk/programmes/wind-innovation-hub",
+      "title_original": "Wind Innovation Hub",
+      "discovery_source_id": "s_ore",
+      "discovered_at": "2026-12-14T05:45:13.294241+00:00",
+      "status": "pending_editorial_review"
+    },
+    {
+      "id": "candidate_83f5bf198b96ab8a",
+      "url": "https://www.sri.com/research/advanced-technology-and-systems-division/",
+      "title_original": "Advanced Technology & Systems",
+      "discovery_source_id": "s_peer_384f2605c916",
+      "discovered_at": "2026-12-14T05:45:13.294241+00:00",
+      "status": "pending_editorial_review"
+    },
+    {
+      "id": "candidate_daf849b9ec7879df",
+      "url": "https://www.sri.com/commercialization/innovation-strategy-policy/",
+      "title_original": "Center for Innovation, Strategy & Policy",
+      "discovery_source_id": "s_peer_384f2605c916",
+      "discovered_at": "2026-12-14T05:45:13.294241+00:00",
+      "status": "pending_editorial_review"
+    },
+    {
+      "id": "candidate_dd32bfd56d6ee276",
+      "url": "https://www.sri.com/commercialization/the-nomura-sri-innovation-center/",
+      "title_original": "Nomura-SRI Innovation Center",
+      "discovery_source_id": "s_peer_384f2605c916",
+      "discovered_at": "2026-12-14T05:45:13.294241+00:00",
+      "status": "pending_editorial_review"
+    },
+    {
+      "id": "candidate_31e553bebe408217",
+      "url": "https://www.vttresearch.com/en/ourservices/plant-biotechnology",
+      "title_original": "Plant biotechnology",
+      "discovery_source_id": "s_peer_5037d1cda2d1",
+      "discovered_at": "2026-12-14T05:45:13.294241+00:00",
+      "status": "pending_editorial_review"
+    },
+    {
+      "id": "candidate_0eb8fb7fa71b7c64",
+      "url": "https://www.vttresearch.com/en/ourservices/arctic-marine-technology-and-wind-power",
+      "title_original": "Arctic marine technology",
+      "discovery_source_id": "s_peer_5037d1cda2d1",
+      "discovered_at": "2026-12-14T05:45:13.294241+00:00",
+      "status": "pending_editorial_review"
+    },
+    {
+      "id": "candidate_4c9ee54de611b440",
+      "url": "https://www.vttresearch.com/en/ourservices/innovations-and-business-ecosystems",
+      "title_original": "Innovations and business ecosystems",
+      "discovery_source_id": "s_peer_5037d1cda2d1",
+      "discovered_at": "2026-12-14T05:45:13.294241+00:00",
+      "status": "pending_editorial_review"
+    },
+    {
+      "id": "candidate_f104993fdd8a81fd",
+      "url": "https://www.vttresearch.com/en/ourservices/6g-hardware-technologies",
+      "title_original": "6G hardware technologies",
+      "discovery_source_id": "s_peer_5037d1cda2d1",
+      "discovered_at": "2026-12-14T05:45:13.294241+00:00",
+      "status": "pending_editorial_review"
+    },
+    {
+      "id": "candidate_76ee045ccf19ffaa",
+      "url": "https://www.vttresearch.com/en/ourservices/fusion-energy-research-and-services",
+      "title_original": "Fusion energy research",
+      "discovery_source_id": "s_peer_5037d1cda2d1",
+      "discovered_at": "2026-12-14T05:45:13.294241+00:00",
+      "status": "pending_editorial_review"
+    },
+    {
+      "id": "candidate_b632e53a9c1d9e04",
+      "url": "https://www.vttresearch.com/en/ourservices/hydrogen-technologies",
+      "title_original": "Hydrogen technologies and fuel cells",
+      "discovery_source_id": "s_peer_5037d1cda2d1",
+      "discovered_at": "2026-12-14T05:45:13.294241+00:00",
+      "status": "pending_editorial_review"
+    },
+    {
+      "id": "candidate_be8fdc164de26662",
+      "url": "https://www.vttresearch.com/en/ourservices/diagnostic-technologies",
+      "title_original": "Diagnostic technologies",
+      "discovery_source_id": "s_peer_5037d1cda2d1",
+      "discovered_at": "2026-12-14T05:45:13.294241+00:00",
+      "status": "pending_editorial_review"
+    },
+    {
+      "id": "candidate_d302cf3e5ee4418e",
+      "url": "https://www.vttresearch.com/en/ourservices/space-technology",
+      "title_original": "Space technology",
+      "discovery_source_id": "s_peer_5037d1cda2d1",
+      "discovered_at": "2026-12-14T05:45:13.294241+00:00",
+      "status": "pending_editorial_review"
+    },
+    {
+      "id": "candidate_0141a114134a58ed",
+      "url": "https://www.vttresearch.com/en/ourservices/battery-technologies",
+      "title_original": "Battery technologies",
+      "discovery_source_id": "s_peer_5037d1cda2d1",
+      "discovered_at": "2026-12-14T05:45:13.294241+00:00",
+      "status": "pending_editorial_review"
+    },
+    {
+      "id": "candidate_1e24baab03a8a224",
+      "url": "https://www.vttresearch.com/en/about-vtt/how-partner-vtt",
+      "title_original": "How to partner with VTT",
+      "discovery_source_id": "s_peer_5037d1cda2d1",
+      "discovered_at": "2026-12-14T05:45:13.294241+00:00",
+      "status": "pending_editorial_review"
+    },
+    {
+      "id": "candidate_cce79073227a7db0",
+      "url": "https://www.vttresearch.com/en/technology-infrastructures",
+      "title_original": "research facilities",
+      "discovery_source_id": "s_peer_5037d1cda2d1",
+      "discovered_at": "2026-12-14T05:45:13.294241+00:00",
+      "status": "pending_editorial_review"
+    },
+    {
+      "id": "candidate_9fd39cdf21c3af79",
+      "url": "https://www.vttresearch.com/en/news-and-ideas/case-elcogen-solid-oxide-technology-advances-green-transition",
+      "title_original": "See how Elcogen advanced its technology towards global markets",
+      "discovery_source_id": "s_peer_5037d1cda2d1",
+      "discovered_at": "2026-12-14T05:45:13.294241+00:00",
+      "status": "pending_editorial_review"
+    },
+    {
+      "id": "candidate_1add005b8a9e5ebd",
+      "url": "https://www.vttresearch.com/en/about-us/why-partner-us/partner-us-eu-programmes",
+      "title_original": "multi-party, publicly funded research project",
+      "discovery_source_id": "s_peer_5037d1cda2d1",
+      "discovered_at": "2026-12-14T05:45:13.294241+00:00",
+      "status": "pending_editorial_review"
+    },
+    {
+      "id": "candidate_df2f7b53a0ef4e1e",
+      "url": "https://www.nsf.gov/funding/initiatives/reu",
+      "title_original": "Research Experiences for Undergraduates",
+      "discovery_source_id": "s_peer_618e51a76826",
+      "discovered_at": "2026-12-14T05:45:13.294241+00:00",
+      "status": "pending_editorial_review"
+    },
+    {
+      "id": "candidate_6f7f4a1a3c152ac3",
+      "url": "https://www.nsf.gov/funding/early-career-researchers",
+      "title_original": "For Early-Career Researchers",
+      "discovery_source_id": "s_peer_618e51a76826",
+      "discovered_at": "2026-12-14T05:45:13.294241+00:00",
+      "status": "pending_editorial_review"
+    },
+    {
+      "id": "candidate_9ccb95dbb0f3eb6e",
+      "url": "https://www.nsf.gov/focus-areas/biotechnology",
+      "title_original": "Biotechnology",
+      "discovery_source_id": "s_peer_618e51a76826",
+      "discovered_at": "2026-12-14T05:45:13.294241+00:00",
+      "status": "pending_editorial_review"
+    },
+    {
+      "id": "candidate_9013300cf2556c53",
+      "url": "https://www.nsf.gov/focus-areas/materials",
+      "title_original": "Materials Research",
+      "discovery_source_id": "s_peer_618e51a76826",
+      "discovered_at": "2026-12-14T05:45:13.294241+00:00",
+      "status": "pending_editorial_review"
+    },
+    {
+      "id": "candidate_b6d4dbb22fd0db26",
+      "url": "https://www.nsf.gov/focus-areas/research-partnerships",
+      "title_original": "Research Partnerships",
+      "discovery_source_id": "s_peer_618e51a76826",
+      "discovered_at": "2026-12-14T05:45:13.294241+00:00",
+      "status": "pending_editorial_review"
+    },
+    {
+      "id": "candidate_32c087525a8693db",
+      "url": "https://www.nsf.gov/tip",
+      "title_original": "Technology, Innovation & Partnerships (TIP)",
+      "discovery_source_id": "s_peer_618e51a76826",
+      "discovered_at": "2026-12-14T05:45:13.294241+00:00",
+      "status": "pending_editorial_review"
+    },
+    {
+      "id": "candidate_a0bd764f74204538",
+      "url": "https://www.nsf.gov/funding/opportunities/iucrc-industry-university-cooperative-research-centers-program/5501",
+      "title_original": "Industry-University Cooperative Research Centers Program (IUCRC)",
+      "discovery_source_id": "s_peer_618e51a76826",
+      "discovered_at": "2026-12-14T05:45:13.294241+00:00",
+      "status": "pending_editorial_review"
+    },
+    {
+      "id": "candidate_4faa5d63cb4b8cf2",
+      "url": "https://www.nsf.gov/notices/important/important-notice-no-149-updates-nsf-research-security/in149",
+      "title_original": "research security policies",
+      "discovery_source_id": "s_peer_618e51a76826",
+      "discovered_at": "2026-12-14T05:45:13.294241+00:00",
+      "status": "pending_editorial_review"
+    },
+    {
+      "id": "candidate_3a00559f49f5838d",
+      "url": "https://www.nsf.gov/research-security",
+      "title_original": "Research Security",
+      "discovery_source_id": "s_peer_618e51a76826",
+      "discovered_at": "2026-12-14T05:45:13.294241+00:00",
+      "status": "pending_editorial_review"
+    },
+    {
+      "id": "candidate_0b8a08e7093439ec",
+      "url": "https://www.yissum.co.il/catalog/?mode=technologies",
+      "title_original": "Technologies",
+      "discovery_source_id": "s_peer_9d7101415ca4",
+      "discovered_at": "2026-12-14T05:45:13.294241+00:00",
+      "status": "pending_editorial_review"
+    },
+    {
+      "id": "candidate_0003d37f7c02467a",
+      "url": "https://www.yissum.co.il/partnership-models/",
+      "title_original": "Partnership Models",
+      "discovery_source_id": "s_peer_9d7101415ca4",
+      "discovered_at": "2026-12-14T05:45:13.294241+00:00",
+      "status": "pending_editorial_review"
+    },
+    {
+      "id": "candidate_e71b39c795e812c0",
+      "url": "https://www.yissum.co.il/faculty-researchers/",
+      "title_original": "Faculty & Researchers",
+      "discovery_source_id": "s_peer_9d7101415ca4",
+      "discovered_at": "2026-12-14T05:45:13.294241+00:00",
+      "status": "pending_editorial_review"
     }
   ],
   "observations": [],
-  "updated_at": "2026-12-06T22:25:20.822195+00:00",
-  "last_run_date": "2026-12-06",
+  "updated_at": "2026-12-14T05:45:13.294241+00:00",
+  "last_run_date": "2026-12-14",
   "method": "bounded_official_source_watch_and_news_alias_matching",
   "review_policy": "Candidates and news associations are not verified case facts. Editorial review is required before promotion."
 }

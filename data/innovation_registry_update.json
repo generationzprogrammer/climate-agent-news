@@ -1,13 +1,11 @@
 {
-  "checked_at": "2026-12-06T22:25:17.727743+00:00",
-  "added": 1,
-  "added_by_country": {
-    "BR": 1
-  },
+  "checked_at": "2026-12-14T05:45:09.887866+00:00",
+  "added": 0,
+  "added_by_country": {},
   "total_registry_cases": 480,
   "candidate_decisions": {
-    "already_present": 361,
-    "admitted": 1,
+    "outside_documented_industry_scope": 17,
+    "already_present": 408,
     "same_institution_already_present_oi_cnpem": 1,
     "outside_selected_technical_scope": 229,
     "rejected_incomplete_project": 6,
@@ -29,7 +27,7 @@
         {
           "source": "nsf_iucrc",
           "url": "https://iucrc.nsf.gov/centers/",
-          "fetched_at_utc": "2026-12-06T22:24:43.189721+00:00",
+          "fetched_at_utc": "2026-12-14T05:44:34.552372+00:00",
           "sha256": "07d105f0c85095d66eec539c5034f4134251b18325bfeca7917fce198899ea3a",
           "bytes": 2167719,
           "robots_url": "https://iucrc.nsf.gov/robots.txt",
@@ -41,7 +39,7 @@
         {
           "source": "nsf_programme",
           "url": "https://iucrc.nsf.gov/universities/",
-          "fetched_at_utc": "2026-12-06T22:24:44.324451+00:00",
+          "fetched_at_utc": "2026-12-14T05:44:35.756904+00:00",
           "sha256": "35e2ebb356fc611de23bf4d9043a1a74caff2da2035d8684073a2b5a084db9a3",
           "bytes": 26287,
           "robots_url": "https://iucrc.nsf.gov/robots.txt",
@@ -60,9 +58,9 @@
         {
           "source": "embrapii_export",
           "url": "https://embrapii.org.br/nossas-unidades/?export_xls=1",
-          "fetched_at_utc": "2026-12-06T22:24:48.904618+00:00",
-          "sha256": "4c79a9364f1e9e4a64a86ffba8d641cab8ca90fd28c56025689f7e30f6cd544e",
-          "bytes": 47401,
+          "fetched_at_utc": "2026-12-14T05:44:40.604640+00:00",
+          "sha256": "0a7dbf29580334d71e606e774bea097559ab0a9d1a6c11bab4c3819143d7c6a8",
+          "bytes": 47392,
           "robots_url": "https://embrapii.org.br/robots.txt",
           "robots_status": 200,
           "status": "ok",
@@ -72,9 +70,9 @@
         {
           "source": "embrapii_programme",
           "url": "https://embrapii.org.br/perguntas-frequentes/",
-          "fetched_at_utc": "2026-12-06T22:24:52.737422+00:00",
-          "sha256": "fe26ddd5e6129a8e6c68ddb7f5aeed01c1767683d58e6811bce011a61cbf183b",
-          "bytes": 165303,
+          "fetched_at_utc": "2026-12-14T05:44:43.968270+00:00",
+          "sha256": "e595d1c34dc6bc3933dd1c4bca762e65fea62586b9e91c3c6c11ef9d2010d6a7",
+          "bytes": 163544,
           "robots_url": "https://embrapii.org.br/robots.txt",
           "robots_status": 200,
           "status": "ok",
@@ -91,8 +89,8 @@
         {
           "source": "australia_crcp",
           "url": "https://business.gov.au/grants-and-programs/cooperative-research-centres-projects-crcp-grants/crc-projects-selection-round-outcomes",
-          "fetched_at_utc": "2026-12-06T22:24:56.292268+00:00",
-          "sha256": "28ea0413646f4b7efa152b42006853e6a4ab95f4ec6d5abf0c2613e2c898fefd",
+          "fetched_at_utc": "2026-12-14T05:44:47.387889+00:00",
+          "sha256": "c11f26294170020b29a7df1ead90eca158e0c0f1397275d3929287ed60454491",
           "bytes": 786950,
           "robots_url": "https://business.gov.au/robots.txt",
           "robots_status": 200,
@@ -103,8 +101,8 @@
         {
           "source": "au_programme",
           "url": "https://business.gov.au/grants-and-programs/cooperative-research-centres-projects-crcp-grants",
-          "fetched_at_utc": "2026-12-06T22:24:59.473245+00:00",
-          "sha256": "983dca1b2798315a518c10c22a282e5d7d32c9571d12e988d5d1fa8da6c8db0a",
+          "fetched_at_utc": "2026-12-14T05:44:50.808152+00:00",
+          "sha256": "cae593b4b10f59d1bf623bba36e0b7260543ea4c3380818e55bdee676a096277",
           "bytes": 396845,
           "robots_url": "https://business.gov.au/robots.txt",
           "robots_status": 200,
@@ -116,8 +114,46 @@
     },
     {
       "registry": "africa",
-      "status": "failed",
-      "error": "RuntimeError:fetch_status_500_curl_0"
+      "status": "ok",
+      "candidates": 63,
+      "sources": [
+        {
+          "source": "africa_ace",
+          "url": "https://ace.aau.org/ace-impact-centers/",
+          "fetched_at_utc": "2026-12-14T05:44:53.360269+00:00",
+          "sha256": "a597493a54580f11a97fe7894375aa4bb5030d1f4d00818525aa2b24cc4d14b5",
+          "bytes": 167257,
+          "robots_url": "https://ace.aau.org/robots.txt",
+          "robots_status": 200,
+          "status": "ok",
+          "parser_version": "2026.10.18",
+          "storage": "private cached HTML; public metadata and factual compilations only"
+        },
+        {
+          "source": "africa_ace2",
+          "url": "https://ace2.iucea.org/industry/",
+          "fetched_at_utc": "2026-12-14T05:44:59.800580+00:00",
+          "sha256": "3465fde7c2fb9ab5ff0267deae6ae78218e36997563398fffaec6193f04679f2",
+          "bytes": 109072,
+          "robots_url": "https://ace2.iucea.org/robots.txt",
+          "robots_status": 200,
+          "status": "ok",
+          "parser_version": "2026.10.18",
+          "storage": "private cached HTML; public metadata and factual compilations only"
+        },
+        {
+          "source": "ace_programme",
+          "url": "https://ace.aau.org/about-ace-impact/",
+          "fetched_at_utc": "2026-12-14T05:45:02.601424+00:00",
+          "sha256": "8de5eed987162b18e4af8a7f9ac79f341094acaab4ccce013bb8caffb6bdc025",
+          "bytes": 166999,
+          "robots_url": "https://ace.aau.org/robots.txt",
+          "robots_status": 200,
+          "status": "ok",
+          "parser_version": "2026.10.18",
+          "storage": "private cached HTML; public metadata and factual compilations only"
+        }
+      ]
     },
     {
       "registry": "jst_coinext",
@@ -127,7 +163,7 @@
         {
           "source": "jst_coinext",
           "url": "https://www.jst.go.jp/pf/platform/site.html",
-          "fetched_at_utc": "2026-12-06T22:25:15.534369+00:00",
+          "fetched_at_utc": "2026-12-14T05:45:07.756346+00:00",
           "sha256": "b9a126fff0ec0fa60e5009b3fb8eded2b5afb8e558b7655efff24c6d336189b4",
           "bytes": 30119,
           "robots_url": "https://www.jst.go.jp/robots.txt",
@@ -139,7 +175,7 @@
         {
           "source": "jst_programme",
           "url": "https://www.jst.go.jp/pf/platform/outline.html",
-          "fetched_at_utc": "2026-12-06T22:25:17.495416+00:00",
+          "fetched_at_utc": "2026-12-14T05:45:09.678026+00:00",
           "sha256": "b43e7a28aee3eae9fffcb00923b16620d711f998fa12420245e73b5eb3fb4972",
           "bytes": 28721,
           "robots_url": "https://www.jst.go.jp/robots.txt",
@@ -152,6 +188,384 @@
     }
   ],
   "decisions": [
+    {
+      "candidate_key": "africa_ace_5156210c8175",
+      "registry": "africa_ace",
+      "country": "GN",
+      "decision": "outside_documented_industry_scope"
+    },
+    {
+      "candidate_key": "africa_ace_b734a02ddd01",
+      "registry": "africa_ace",
+      "country": "GM",
+      "decision": "already_present"
+    },
+    {
+      "candidate_key": "africa_ace_d094cb8a7257",
+      "registry": "africa_ace",
+      "country": "GN",
+      "decision": "already_present"
+    },
+    {
+      "candidate_key": "africa_ace2_696d00e09f31",
+      "registry": "africa_ace2",
+      "country": "MZ",
+      "decision": "already_present"
+    },
+    {
+      "candidate_key": "africa_ace2_bb729b0ecb8f",
+      "registry": "africa_ace2",
+      "country": "ZM",
+      "decision": "already_present"
+    },
+    {
+      "candidate_key": "africa_ace_25f7122c7e4c",
+      "registry": "africa_ace",
+      "country": "DJ",
+      "decision": "already_present"
+    },
+    {
+      "candidate_key": "africa_ace_49e5a1bf4e3f",
+      "registry": "africa_ace",
+      "country": "BJ",
+      "decision": "already_present"
+    },
+    {
+      "candidate_key": "africa_ace_59b48b0c044a",
+      "registry": "africa_ace",
+      "country": "BJ",
+      "decision": "outside_documented_industry_scope"
+    },
+    {
+      "candidate_key": "africa_ace_6c841cd72bf3",
+      "registry": "africa_ace",
+      "country": "NE",
+      "decision": "outside_documented_industry_scope"
+    },
+    {
+      "candidate_key": "africa_ace_90870957240f",
+      "registry": "africa_ace",
+      "country": "BJ",
+      "decision": "already_present"
+    },
+    {
+      "candidate_key": "africa_ace_aef42874725b",
+      "registry": "africa_ace",
+      "country": "DJ",
+      "decision": "already_present"
+    },
+    {
+      "candidate_key": "africa_ace_b1eb9daf17d8",
+      "registry": "africa_ace",
+      "country": "NE",
+      "decision": "already_present"
+    },
+    {
+      "candidate_key": "africa_ace_e91f30bfb9d4",
+      "registry": "africa_ace",
+      "country": "NE",
+      "decision": "already_present"
+    },
+    {
+      "candidate_key": "africa_ace2_9686bf872a4c",
+      "registry": "africa_ace2",
+      "country": "UG",
+      "decision": "already_present"
+    },
+    {
+      "candidate_key": "africa_ace2_a159ccd1b900",
+      "registry": "africa_ace2",
+      "country": "TZ",
+      "decision": "already_present"
+    },
+    {
+      "candidate_key": "africa_ace2_c46770536562",
+      "registry": "africa_ace2",
+      "country": "ET",
+      "decision": "already_present"
+    },
+    {
+      "candidate_key": "africa_ace2_e81c8ebefe40",
+      "registry": "africa_ace2",
+      "country": "ET",
+      "decision": "already_present"
+    },
+    {
+      "candidate_key": "africa_ace_00522987717e",
+      "registry": "africa_ace",
+      "country": "BF",
+      "decision": "outside_documented_industry_scope"
+    },
+    {
+      "candidate_key": "africa_ace_376e40bf8729",
+      "registry": "africa_ace",
+      "country": "BF",
+      "decision": "outside_documented_industry_scope"
+    },
+    {
+      "candidate_key": "africa_ace_3ac6d9a417b2",
+      "registry": "africa_ace",
+      "country": "SN",
+      "decision": "already_present"
+    },
+    {
+      "candidate_key": "africa_ace_63048acfd51f",
+      "registry": "africa_ace",
+      "country": "BF",
+      "decision": "already_present"
+    },
+    {
+      "candidate_key": "africa_ace_7bcd6dce8439",
+      "registry": "africa_ace",
+      "country": "TG",
+      "decision": "already_present"
+    },
+    {
+      "candidate_key": "africa_ace_81cc97ae4071",
+      "registry": "africa_ace",
+      "country": "TG",
+      "decision": "already_present"
+    },
+    {
+      "candidate_key": "africa_ace_844f78a9eb70",
+      "registry": "africa_ace",
+      "country": "BF",
+      "decision": "already_present"
+    },
+    {
+      "candidate_key": "africa_ace_9259992fb382",
+      "registry": "africa_ace",
+      "country": "SN",
+      "decision": "outside_documented_industry_scope"
+    },
+    {
+      "candidate_key": "africa_ace_9f026ca95b2b",
+      "registry": "africa_ace",
+      "country": "TG",
+      "decision": "already_present"
+    },
+    {
+      "candidate_key": "africa_ace_f19f6db09b69",
+      "registry": "africa_ace",
+      "country": "SN",
+      "decision": "outside_documented_industry_scope"
+    },
+    {
+      "candidate_key": "africa_ace_f4d088ede75d",
+      "registry": "africa_ace",
+      "country": "SN",
+      "decision": "already_present"
+    },
+    {
+      "candidate_key": "africa_ace_f6842e6d2e27",
+      "registry": "africa_ace",
+      "country": "BF",
+      "decision": "already_present"
+    },
+    {
+      "candidate_key": "africa_ace2_cb185ad6a0ed",
+      "registry": "africa_ace2",
+      "country": "KE",
+      "decision": "already_present"
+    },
+    {
+      "candidate_key": "africa_ace2_2cdecca9817d",
+      "registry": "africa_ace2",
+      "country": "RW",
+      "decision": "already_present"
+    },
+    {
+      "candidate_key": "africa_ace2_32f252289f2a",
+      "registry": "africa_ace2",
+      "country": "RW",
+      "decision": "already_present"
+    },
+    {
+      "candidate_key": "africa_ace2_a486d945c5ce",
+      "registry": "africa_ace2",
+      "country": "RW",
+      "decision": "already_present"
+    },
+    {
+      "candidate_key": "africa_ace_027306cfdf1d",
+      "registry": "africa_ace",
+      "country": "CI",
+      "decision": "already_present"
+    },
+    {
+      "candidate_key": "africa_ace_074e07cc0d39",
+      "registry": "africa_ace",
+      "country": "CI",
+      "decision": "already_present"
+    },
+    {
+      "candidate_key": "africa_ace_4dc2adb77290",
+      "registry": "africa_ace",
+      "country": "CI",
+      "decision": "already_present"
+    },
+    {
+      "candidate_key": "africa_ace_d8411205dd22",
+      "registry": "africa_ace",
+      "country": "CI",
+      "decision": "already_present"
+    },
+    {
+      "candidate_key": "africa_ace_1325272c17b7",
+      "registry": "africa_ace",
+      "country": "GH",
+      "decision": "already_present"
+    },
+    {
+      "candidate_key": "africa_ace_1e7090c59b9d",
+      "registry": "africa_ace",
+      "country": "GH",
+      "decision": "already_present"
+    },
+    {
+      "candidate_key": "africa_ace_1efc810a314f",
+      "registry": "africa_ace",
+      "country": "GH",
+      "decision": "outside_documented_industry_scope"
+    },
+    {
+      "candidate_key": "africa_ace_281d2715298c",
+      "registry": "africa_ace",
+      "country": "GH",
+      "decision": "already_present"
+    },
+    {
+      "candidate_key": "africa_ace_2933845f0dcc",
+      "registry": "africa_ace",
+      "country": "GH",
+      "decision": "already_present"
+    },
+    {
+      "candidate_key": "africa_ace_3be54c12f304",
+      "registry": "africa_ace",
+      "country": "GH",
+      "decision": "already_present"
+    },
+    {
+      "candidate_key": "africa_ace_76819c1c432d",
+      "registry": "africa_ace",
+      "country": "GH",
+      "decision": "outside_documented_industry_scope"
+    },
+    {
+      "candidate_key": "africa_ace_9bb39b6e467f",
+      "registry": "africa_ace",
+      "country": "GH",
+      "decision": "already_present"
+    },
+    {
+      "candidate_key": "africa_ace_e6a7de7c1831",
+      "registry": "africa_ace",
+      "country": "GH",
+      "decision": "already_present"
+    },
+    {
+      "candidate_key": "africa_ace_03d117c621e8",
+      "registry": "africa_ace",
+      "country": "NG",
+      "decision": "outside_documented_industry_scope"
+    },
+    {
+      "candidate_key": "africa_ace_0498a4b5e2f2",
+      "registry": "africa_ace",
+      "country": "NG",
+      "decision": "outside_documented_industry_scope"
+    },
+    {
+      "candidate_key": "africa_ace_183eab7091d2",
+      "registry": "africa_ace",
+      "country": "NG",
+      "decision": "already_present"
+    },
+    {
+      "candidate_key": "africa_ace_24fd2e819227",
+      "registry": "africa_ace",
+      "country": "NG",
+      "decision": "outside_documented_industry_scope"
+    },
+    {
+      "candidate_key": "africa_ace_25d46832e0d3",
+      "registry": "africa_ace",
+      "country": "NG",
+      "decision": "already_present"
+    },
+    {
+      "candidate_key": "africa_ace_3bd57a3f81e3",
+      "registry": "africa_ace",
+      "country": "NG",
+      "decision": "already_present"
+    },
+    {
+      "candidate_key": "africa_ace_3eb48d57a029",
+      "registry": "africa_ace",
+      "country": "NG",
+      "decision": "outside_documented_industry_scope"
+    },
+    {
+      "candidate_key": "africa_ace_4180595a8051",
+      "registry": "africa_ace",
+      "country": "NG",
+      "decision": "already_present"
+    },
+    {
+      "candidate_key": "africa_ace_4d8e64d6de91",
+      "registry": "africa_ace",
+      "country": "NG",
+      "decision": "already_present"
+    },
+    {
+      "candidate_key": "africa_ace_5a4f64f80896",
+      "registry": "africa_ace",
+      "country": "NG",
+      "decision": "already_present"
+    },
+    {
+      "candidate_key": "africa_ace_6a610060c153",
+      "registry": "africa_ace",
+      "country": "NG",
+      "decision": "outside_documented_industry_scope"
+    },
+    {
+      "candidate_key": "africa_ace_6bd44e673409",
+      "registry": "africa_ace",
+      "country": "NG",
+      "decision": "outside_documented_industry_scope"
+    },
+    {
+      "candidate_key": "africa_ace_935a5f9c9a4f",
+      "registry": "africa_ace",
+      "country": "NG",
+      "decision": "already_present"
+    },
+    {
+      "candidate_key": "africa_ace_c48c3528d78f",
+      "registry": "africa_ace",
+      "country": "NG",
+      "decision": "outside_documented_industry_scope"
+    },
+    {
+      "candidate_key": "africa_ace_c92c9b2d957b",
+      "registry": "africa_ace",
+      "country": "NG",
+      "decision": "already_present"
+    },
+    {
+      "candidate_key": "africa_ace_ce9788a20cdd",
+      "registry": "africa_ace",
+      "country": "NG",
+      "decision": "outside_documented_industry_scope"
+    },
+    {
+      "candidate_key": "africa_ace_dc359f2ca3ad",
+      "registry": "africa_ace",
+      "country": "NG",
+      "decision": "already_present"
+    },
     {
       "candidate_key": "jst_coinext_02439a4aa2de",
       "registry": "jst_coinext",
@@ -684,7 +1098,7 @@
       "candidate_key": "embrapii_export_8592686608a6",
       "registry": "embrapii_export",
       "country": "BR",
-      "decision": "admitted"
+      "decision": "already_present"
     },
     {
       "candidate_key": "embrapii_export_8a79a1e9a570",
@@ -3759,7 +4173,5 @@
       "decision": "already_present"
     }
   ],
-  "added_case_ids": [
-    "oi_reg_embrapii_export_8592686608a6"
-  ]
+  "added_case_ids": []
 }
